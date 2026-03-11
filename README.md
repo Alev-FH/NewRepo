@@ -1,3 +1,5 @@
+Minor Version
+
 Feature NF added
 
 NewRepo Edit: Salut
